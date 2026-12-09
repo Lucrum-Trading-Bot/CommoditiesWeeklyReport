@@ -1,0 +1,15 @@
+pandas
+numpy
+requests
+yfinance
+pandas-market-calendars
+matplotlib
+python-docx
+python-dotenv
+tzdata
+openpyxl>=3.1.5
+pypdf>=4
+xlrd>=2
+lxml
+html5lib
+beautifulsoup4
